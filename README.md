@@ -1,1 +1,1 @@
-# skill-craft-technology-ML-project-task-4
+# Skill Craft Technology Task 4 Machine Learning Hand Gesture Detection
